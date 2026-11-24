@@ -1,0 +1,28 @@
+# data trees (large, kept outside the repository)
+00.raw_data/
+01.imputed_data/
+02.GEA_1555_imputed/
+derived/
+figures_out/
+
+# common outputs
+*.pdf
+*.png
+!docs/**/*.png
+*.rds
+*.RData
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# keep the code
+!*.R
+!*.py
+!*.sh

@@ -1,0 +1,3 @@
+# Store every text file with LF line endings and check it out as LF on every platform,
+# so the shell scripts run under WSL/Linux without conversion.
+* text=auto eol=lf
